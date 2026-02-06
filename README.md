@@ -5,6 +5,8 @@ This script automates Discord quests sequentially.
 
 ## How to use with Vencord
 
+> **Prerequisite**: You must have Vencord installed. [Installation Guide](https://docs.vencord.dev/installing/)
+
 1. **Open Vencord Settings**:
     - Go to Discord Settings -> `Vencord` -> `Plugins`.
     - Search for `UserScript` and enable it if not already enabled.
