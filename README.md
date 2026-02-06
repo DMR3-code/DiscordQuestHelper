@@ -16,6 +16,8 @@ This script automates Discord quests sequentially.
     4. Copy this `index.tsx` file into that folder.
     5. Run `pnpm build` (or `npm run build`) in your Vencord directory to compile user plugins (if required by your setup) or simply restart Discord if using an auto-loading setup.
     6. Enable `QuestHelper` in Vencord Settings.
+    7. Use the **/quests start** command in any text channel to begin the quest helper.
+    8. Use **/quests stop** to abort.
 
 ## Features
 
