@@ -19,6 +19,16 @@ This script automates Discord quests sequentially.
     7. Use the **/quests start** command in any text channel to begin the quest helper.
     8. Use **/quests stop** to abort.
 
+## Legacy Usage (Console Script)
+
+If you prefer not to install the full plugin, you can use the standalone script:
+
+1. Open Discord Console (`Ctrl+Shift+I`).
+2. Copy the content of `legacy_quest_script.js`.
+3. Paste it into the console and hit Enter.
+
+*Note: The legacy script matches the original Gist behavior and does not support slash commands or toast notifications.*
+
 ## Features
 
 - **Sequential Execution**: Runs quests one by one, ensuring no conflicts.
