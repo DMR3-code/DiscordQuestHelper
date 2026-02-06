@@ -3,6 +3,12 @@
 This script automates Discord quests sequentially.
 > **Note**: This is a fork of [aamiaa/204cd9d42013ded9faf646fae7f89fbb](https://gist.github.com/aamiaa/204cd9d42013ded9faf646fae7f89fbb).
 
+## ⚠️ Legal Disclaimer (Read Carefully)
+
+> **Discord Terms of Service**: Automating user actions ("self-botting") is against Discord's Terms of Service. This script sends automated API requests to spoof quest progress.
+>
+> **Use at your own risk**: The authors are not responsible for any account suspensions or bans resulting from the use of this tool.
+
 ## How to use with Vencord
 
 > **Prerequisite**: You must have Vencord installed. [Installation Guide](https://docs.vencord.dev/installing/)
