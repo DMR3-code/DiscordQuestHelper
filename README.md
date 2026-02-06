@@ -9,12 +9,13 @@ This script automates Discord quests sequentially.
     - Go to Discord Settings -> `Vencord` -> `Plugins`.
     - Search for `UserScript` and enable it if not already enabled.
 
-2. **Add the Script**:
-    - Click on the `Open Plugins Folder` (or UserScripts folder) button in the Vencord settings (usually typically found under the UserScript plugin settings or the main Vencord tab).
-    - Alternative: You can simply paste the content of `quest_script.js` directly into the Discord Console (Ctrl+Shift+I -> Console) for a one-time run.
-    - If using the UserScript plugin:
-        - Copy the `quest_script.js` file from this folder to your Vencord UserScripts directory.
-        - Vencord should load it automatically (you might need to restart Discord (Ctrl+R)).
+- **Install as User Plugin**:
+    1. Open Vencord Settings -> `Plugins`.
+    2. Click `Open Plugins Folder`.
+    3. Create a new folder named `QuestHelper` inside `userplugins` (or similar).
+    4. Copy this `index.tsx` file into that folder.
+    5. Run `pnpm build` (or `npm run build`) in your Vencord directory to compile user plugins (if required by your setup) or simply restart Discord if using an auto-loading setup.
+    6. Enable `QuestHelper` in Vencord Settings.
 
 ## Features
 
