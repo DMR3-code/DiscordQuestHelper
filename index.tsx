@@ -313,7 +313,7 @@ async function runQuests(ctx: any) {
 export default definePlugin({
     name: "DiscordQuestHelper",
     description: "Automates Discord quests sequentially",
-    authors: [{ name: "Antigravity", id: 0n }],
+    authors: [{ name: "@DMR3-CODE", id: 0n }],
     commands: [
         {
             name: "quests",

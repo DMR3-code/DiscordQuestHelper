@@ -1,7 +1,7 @@
 /**
  * @name Discord Quest Helper
  * @description Automates Discord quests sequentially.
- * @author User + Antigravity
+ * @author @DMR3-CODE
  * @original_author aamiaa (https://gist.github.com/aamiaa/204cd9d42013ded9faf646fae7f89fbb)
  * @license GPL-3.0
  * @version 1.0.0
